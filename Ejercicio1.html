@@ -1,0 +1,16 @@
+<script>
+    function saludar (nombre, momento) {
+        if (momento === "mañana") {
+            return "Buenos días, " +nombre;
+        } else if (momento === "tarde") {
+            return "Buenas tardes, " +nombre;
+        } else if (momento === "noche") {
+            return "Buenas noches, " +nombre;
+        }
+    }
+    let nombre = prompt ("Escriba su nombre:")
+    let momento = prompt ("Es mañana, tarde o noche?: ")
+    let saludo = saludar (nombre, momento)
+    
+    alert(saludo)
+</script>

@@ -1,0 +1,14 @@
+<script>
+    function calculardorPropina (total, porcentaje) {
+        if (porcentaje <0) {
+            return "porcentaje invalida"
+        } let propina = total * (porcentaje / 100)
+        let totalaPagar = total + propina
+        return "propina: " + propina + " Total a pagar: " + totalaPagar
+    }
+    let total = Number (prompt("Ingresa el total de la cuenta: "))
+    let porcentaje = Number (prompt("Ingrese porcentaje de propina: "))
+
+    let resultado = calculardorPropina (total, porcentaje)
+    alert (resultado)
+</script>
